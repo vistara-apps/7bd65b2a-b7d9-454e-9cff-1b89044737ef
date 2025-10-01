@@ -1,0 +1,14 @@
+{
+  "name": "SovereignID Bot",
+  "description": "SovereignID Bot is a Base Mini App built with Zara.",
+  "image": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=OG",
+  "external_url": "https://7bd65b2a-b7d9-454e-9cff-1b89044737ef.vercel.app",
+  "properties": {
+    "app": {
+      "name": "SovereignID Bot",
+      "description": "SovereignID Bot is a Base Mini App built with Zara.",
+      "url": "https://7bd65b2a-b7d9-454e-9cff-1b89044737ef.vercel.app",
+      "icon": "https://0co.to/images/zara-2.png"
+    }
+  }
+}

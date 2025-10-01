@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "SovereignID Bot",
+    "subtitle": "Built with Zara",
+    "description": "SovereignID Bot is a Base Mini App built with Zara.",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://7bd65b2ab7d9454e9cff1b89044737ef-c53r.vercel.app",
+    "splashImageUrl": "https://7bd65b2ab7d9454e9cff1b89044737ef-c53r.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://7bd65b2ab7d9454e9cff1b89044737ef-c53r.vercel.app/image.png",
+    "tagline": "SovereignID Bot",
+    "screenshotUrls": [
+      "https://7bd65b2ab7d9454e9cff1b89044737ef-c53r.vercel.app/screenshot.png",
+      "https://7bd65b2ab7d9454e9cff1b89044737ef-c53r.vercel.app/screenshot.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://7bd65b2ab7d9454e9cff1b89044737ef-c53r.vercel.app/api/webhook"
+  }
+}
